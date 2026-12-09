@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CC Inspo Sites | Roar Media</title>
+  <meta name="claude:search" content="A scroll-driven presentation of fourteen website design references. A 3D tower crane on a construction site lifts one floor per reference onto a growing building, while a panel on the left shows each site's screenshot with a note on why it was selected. Built with Three.js and GSAP in Roar Media navy, cream and red." />
+  <link rel="icon" href="assets/iso.svg" />
+  <link rel="stylesheet" href="fonts/fonts.css" />
+  <link rel="stylesheet" href="css/style.css" />
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "./vendor/three/build/three.module.js",
+        "three/addons/": "./vendor/three/addons/"
+      }
+    }
+  </script>
+</head>
+<body class="is-loading">
+  <!-- Preloader -->
+  <div class="loader" id="loader" aria-hidden="true">
+    <img src="assets/iso.svg" alt="" class="loader-iso" />
+    <div class="loader-bar"><span id="loaderBar"></span></div>
+    <span class="loader-num" id="loaderNum">000</span>
+    <span class="loader-label">Preparing the site</span>
+  </div>
+
+  <!-- Header -->
+  <header class="topbar" id="topbar">
+    <a href="#top" class="topbar-logo" aria-label="Roar Media, back to top">
+      <img src="assets/logo-navy.svg" alt="Roar Media" class="logo logo--navy" />
+      <img src="assets/logo-cream.svg" alt="" class="logo logo--cream" />
+    </a>
+    <span class="topbar-label">CC &middot; Inspo Sites</span>
+    <a href="#threads" class="topbar-cta">Takeaways</a>
+  </header>
+
+  <main>
+    <!-- 1. Construction site: one floor per reference -->
+    <section class="hero" id="top" data-theme="light">
+      <video class="hero-video" id="heroVideo" autoplay muted loop playsinline preload="auto" poster="assets/video/skyline-poster.jpg" aria-hidden="true">
+        <source src="assets/video/skyline.mp4" type="video/mp4" />
+      </video>
+      <canvas id="scene" aria-hidden="true"></canvas>
+      <div class="plan" id="plan" aria-hidden="true"></div>
+
+      <div class="hero-title">
+        <p class="overline">CC &middot; Web Design Inspiration</p>
+        <h1 class="display">Fourteen sites,<br />one <em>floor</em> at a time.</h1>
+        <p class="lede">Each reference goes up as a new floor. Scroll to run the crane.</p>
+      </div>
+
+      <!-- Site panel: image on top, copy below. Filled by js/main.js -->
+      <div class="panel" id="panel" aria-live="polite"></div>
+
+      <div class="hud" aria-hidden="true">
+        <div><span class="hud-label">Floor</span><span class="hud-val" id="hudLevel">00 / 14</span></div>
+        <div><span class="hud-label">Hook</span><span class="hud-val" id="hudHook">66.0 M</span></div>
+      </div>
+
+      <div class="hero-end">
+        <p class="overline">Topped out</p>
+        <h2 class="display">Fourteen floors.<br />One <em>blueprint.</em></h2>
+      </div>
+
+      <div class="scroll-hint" aria-hidden="true"><span>Scroll to build</span><i></i></div>
+    </section>
+
+    <!-- 2. Sites as a list: used on narrow screens and with reduced motion -->
+    <section class="sites" id="sites" data-theme="dark" hidden>
+      <div class="sites-head">
+        <p class="overline">The shortlist</p>
+        <h2 class="display-m">Fourteen <em>references.</em></h2>
+      </div>
+      <div class="sites-list" id="sitesList"></div>
+    </section>
+
+    <!-- 3. Common threads -->
+    <section class="threads" id="threads" data-theme="light">
+      <div class="threads-head">
+        <p class="overline">Common threads</p>
+        <h2 class="display-m">What <em>keeps</em> showing up.</h2>
+      </div>
+      <div class="threads-grid" id="threadsGrid"></div>
+    </section>
+
+    <!-- 4. Closing -->
+    <section class="closing" id="closing" data-theme="dark">
+      <p class="overline">Next</p>
+      <h2 class="display">Now, <em>our</em> version.</h2>
+      <p class="lede">Pick the references that fit the brief. Then we turn them into moodboards and a first design direction.</p>
+      <footer class="foot">
+        <img src="assets/logo-cream.svg" alt="Roar Media" class="foot-logo" />
+        <span>Draft for internal review &middot; December 2026</span>
+      </footer>
+      <p class="credits">
+        3D and textures: "MetLife Building" by NanoRay (CC-BY 4.0, via Sketchfab; logo removed and cut into floors), "Tower crane KB-160" by Randonavt (CC-BY 4.0, via Sketchfab), lighting HDRI and ground texture from Poly Haven (CC0). Background video via Pexels (Pexels License).
+      </p>
+    </section>
+  </main>
+
+  <script src="vendor/gsap.min.js"></script>
+  <script src="vendor/ScrollTrigger.min.js"></script>
+  <script src="vendor/lenis.min.js"></script>
+  <script src="js/sites.js"></script>
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>

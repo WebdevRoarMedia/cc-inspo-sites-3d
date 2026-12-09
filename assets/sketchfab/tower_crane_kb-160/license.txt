@@ -1,0 +1,11 @@
+Model Information:
+* title:	Tower crane KB-160
+* source:	https://sketchfab.com/3d-models/tower-crane-kb-160-b473c900833648ee937646989f4e00a4
+* author:	Randonavt (https://sketchfab.com/Randonavt)
+
+Model License:
+* license type:	CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+* requirements:	Author must be credited. Commercial use is allowed.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "Tower crane KB-160" (https://sketchfab.com/3d-models/tower-crane-kb-160-b473c900833648ee937646989f4e00a4) by Randonavt (https://sketchfab.com/Randonavt) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)

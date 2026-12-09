@@ -1,0 +1,13 @@
+{
+  "name": "cc-inspo-sites-3d",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Scroll-driven CC inspo sites presentation (Three.js + GSAP), Roar Media",
+  "scripts": {
+    "start": "node server.js --open",
+    "serve": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

@@ -1,6 +1,42 @@
 // Inspo sites. Edit copy here; slides are generated from this list.
 window.SITES = [
   {
+    id: "kategora",
+    name: "Kategora 20",
+    url: "https://20.kategora.com/",
+    sector: "Anniversary microsite",
+    place: "Spain",
+    why: "“20 años. Sin atajos.” puts one word in italic, the same single-accent rule in our type system. A cloud of project photos floats around the headline behind an Enter gate, then video interviews and scroll-driven chapters tell the story. A strong model for a brand-story or milestone piece.",
+    tags: ["Italic accent", "Photo cloud", "Video storytelling"]
+  },
+  {
+    id: "unitedcarriers",
+    name: "United Carriers",
+    url: "https://unitedcarriers.com/",
+    sector: "Logistics",
+    place: "APAC freight",
+    why: "Freight forwarding, made cinematic. A glowing planet horizon with market labels floating in space, a heavy extended-caps headline, and pill CTAs. It proves an unglamorous B2B category can open like a film title.",
+    tags: ["Cinematic B2B", "Bold display type", "Map storytelling"]
+  },
+  {
+    id: "era",
+    name: "ERA Residence",
+    url: "https://www.era-residence.com/",
+    sector: "Residential",
+    place: "Estepona, Spain",
+    why: "Deep plum side rails frame full-bleed photography, so the layout feels like a printed brochure. A day/night toggle on the hero and a draggable master plan make exploring the community tactile. The plum is close to our own editorial accent.",
+    tags: ["Framed layout", "Day/night toggle", "Draggable master plan"]
+  },
+  {
+    id: "belgrade",
+    name: "Belgrade Arbor",
+    url: "https://belgradearbor.rs/en",
+    sector: "Residential & business",
+    place: "New Belgrade, Serbia",
+    why: "A branded preloader with a percentage counter, then a floating pill nav with Menu, logo and Inquire over an organic facade render. A 3D experience link, numbered sections, and a stepped payment plan turn a sales site into a guided tour.",
+    tags: ["Pill nav", "Branded preloader", "Guided sales flow"]
+  },
+  {
     id: "repose",
     name: "Reposé Residence",
     url: "https://reposeresidence.com/",
@@ -17,15 +53,6 @@ window.SITES = [
     place: "Brickell Bay, Miami",
     why: "The hero sells the mood and the unit at the same time. A dusk render and a poetic serif line set the tone, while a floating card shows a featured residence with specs and price. Pill CTAs and feature chips keep it scannable, and you can hover a floor to explore.",
     tags: ["Mood + conversion", "Floating card", "Interactive tower"]
-  },
-  {
-    id: "era",
-    name: "ERA Residence",
-    url: "https://www.era-residence.com/",
-    sector: "Residential",
-    place: "Estepona, Spain",
-    why: "Deep plum side rails frame full-bleed photography, so the layout feels like a printed brochure. A day/night toggle on the hero and a draggable master plan make exploring the community tactile. The plum is close to our own editorial accent.",
-    tags: ["Framed layout", "Day/night toggle", "Draggable master plan"]
   },
   {
     id: "lenval",
@@ -46,15 +73,6 @@ window.SITES = [
     tags: ["Oversized wordmark", "Built-in selector", "Day/night render"]
   },
   {
-    id: "kategora",
-    name: "Kategora 20",
-    url: "https://20.kategora.com/",
-    sector: "Anniversary microsite",
-    place: "Spain",
-    why: "“20 años. Sin atajos.” puts one word in italic, the same single-accent rule in our type system. A cloud of project photos floats around the headline behind an Enter gate, then video interviews and scroll-driven chapters tell the story. A strong model for a brand-story or milestone piece.",
-    tags: ["Italic accent", "Photo cloud", "Video storytelling"]
-  },
-  {
     id: "cula",
     name: "Cula",
     url: "https://www.cula.tech/",
@@ -71,15 +89,6 @@ window.SITES = [
     place: "New York",
     why: "Aerial video of the Hudson riverfront opens a warm, human story: “We help New Yorkers find home.” Small photos sit inline inside sentences, neighborhoods get their own tiles, and big numerals carry the proof. Real estate that reads like a person talking.",
     tags: ["Inline photos", "Neighborhood tiles", "Stat row"]
-  },
-  {
-    id: "unitedcarriers",
-    name: "United Carriers",
-    url: "https://unitedcarriers.com/",
-    sector: "Logistics",
-    place: "APAC freight",
-    why: "Freight forwarding, made cinematic. A glowing planet horizon with market labels floating in space, a heavy extended-caps headline, and pill CTAs. It proves an unglamorous B2B category can open like a film title.",
-    tags: ["Cinematic B2B", "Bold display type", "Map storytelling"]
   },
   {
     id: "kononenko",
@@ -116,14 +125,5 @@ window.SITES = [
     place: "Singapore",
     why: "Black canvas, a white line-drawn city, and one orange-red accent on the logo and the words “AI-powered.” A single accent color does the heavy lifting, much like RM Red in our system. The count-up intro adds energy without clutter.",
     tags: ["One accent color", "Wireframe city", "Count-up intro"]
-  },
-  {
-    id: "belgrade",
-    name: "Belgrade Arbor",
-    url: "https://belgradearbor.rs/en",
-    sector: "Residential & business",
-    place: "New Belgrade, Serbia",
-    why: "A branded preloader with a percentage counter, then a floating pill nav with Menu, logo and Inquire over an organic facade render. A 3D experience link, numbered sections, and a stepped payment plan turn a sales site into a guided tour.",
-    tags: ["Pill nav", "Branded preloader", "Guided sales flow"]
   }
 ];
